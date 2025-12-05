@@ -1,0 +1,5 @@
+aiogram==3.5.0        # пример, используй версию, с которой работаешь (пользователь в памяти использует aiogram 3.x)
+python-dotenv
+aiohttp
+aiosqlite             # если используешь SQLite
+SQLAlchemy>=1.4       # опционально, если хочешь ORM

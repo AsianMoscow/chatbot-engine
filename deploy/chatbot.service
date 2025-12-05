@@ -1,0 +1,17 @@
+[Unit]
+Description=Telegram Chatbot Service
+After=network.target
+
+[Service]
+Type=simple
+User=telegram
+WorkingDirectory=/home/telegram/bot
+EnvironmentFile=/home/telegram/bot/.env
+ExecStart=/home/telegram/bot/venv/bin/python -m bot.main
+Restart=always
+RestartSec=5
+StandardOutput=append:/home/telegram/bot/logs/stdout.log
+StandardError=append:/home/telegram/bot/logs/stderr.log
+
+[Install]
+WantedBy=multi-user.target
